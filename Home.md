@@ -1,2 +1,1 @@
-Welcome to the AreasOfAccreditation wiki!
 Для формирования отчета используется библиотека [ClosedXML.Report](https://closedxml.github.io/ClosedXML.Report/docs/ru/Quick-start.html) позволяющая изменить отчет, без необходимости менять исходный код. 
